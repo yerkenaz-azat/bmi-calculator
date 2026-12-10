@@ -1,0 +1,8 @@
+body { font-family: Arial; max-width: 350px; margin: 40px auto; padding: 0 16px; text-align: center; }
+input, button { width: 100%; padding: 10px; margin-bottom: 10px; box-sizing: border-box; }
+button { background: steelblue; color: white; border: none; }
+p:not(:empty) { padding: 12px; }
+.blue { background: lightblue; }
+.green { background: lightgreen; }
+.yellow { background: khaki; }
+.red { background: salmon; }
