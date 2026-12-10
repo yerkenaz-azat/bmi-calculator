@@ -40,4 +40,4 @@ Weight and height must be positive numbers. Otherwise a warning is shown.
 ![error](screenshots/9-error.png)
 
 ## Summary
-In this assignment I built a BMI calculator with Node.js and Express. Also I learned how GET and POST routes work, how to read form data and how to check user input.
+In this assignment I built a BMI calculator with Node.js and Express. I learned how GET and POST routes work, how to read form data and how to check user input.
